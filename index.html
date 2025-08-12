@@ -1,43 +1,50 @@
 <!DOCTYPE html>
-<html lang="es">
+<body lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dashboard Power BI</title>
-  <style>
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background-color: #f4f4f4;
-      text-align: center;
-    }
-    header {
-      background-color: #2c3e50;
-      color: white;
-      padding: 20px;
-    }
-    iframe {
-      width: 90%;
-      height: 600px;
-      border: none;
-      margin-top: 20px;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <title>Inicio</title>
 </head>
+<style>
+        body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #f4f4f4;
+        text-align: center;
+        }
+        header {
+        background-color: #2c3e50;
+        color: white;
+        padding: 20px;
+        }
+        iframe {
+        width: 90%;
+        height: 600px;
+        border: none;
+        margin-top: 20px;
+        }
+</style>
+</head>
+        <h1>Bienvenido a nuestro dashnoard en POWER BI!</h1> 
 <body>
-  <header>
-    <h1> BIENVENIDO A NUESTRO DASHBOARD EN POWER BI! </h1>
-     <h1> Observa los votos válidos, nulos así como el total de votos en cada estado ya sea seleccionando una burbuja del mapa o una casilla </h1>
-    <p>realizado por olivares ortinez daniel y rojas colin edmon IRIC92</p>
-    <p>datos extraidos de https://ine.mx/transparencia/datos-abiertos/#/ </p>
-  </header>
+<header>
+    <h2> Observa los votos válidos, nulos así como el total de votos en cada estado ya sea seleccionando una burbuja del mapa o una casilla </h2>
+    <p>Realizado por Olivares Ortinez Daniel y Rojas colin Edmon, IRIC92</p>
+    <p>Datos extraidos de https://ine.mx/transparencia/datos-abiertos/#/ </p>
 
-  <!-- Iframe corregido -->
-  <iframe 
-    title="Proyecto final- Dash de conteo de votos en mexico 2024"
-    src="https://app.powerbi.com/reportEmbed?reportId=c25b1e0b-356e-4f81-997e-4f51c4339751&autoAuth=true&ctid=773af67d-0d1e-403b-92c2-3dc991998967"
-    allowfullscreen="true">
-  </iframe>
+<iframe
+title="Proyecto final- Dash de conteo de votos en mexico 2024"
+src="https://app.powerbi.com/reportEmbed?reportId=c25b1e0b-356e-4f81-997e-4f51c4339751&autoAuth=true&ctid=773af67d-0d1e-403b-92c2-3dc991998967"
+allowfullscreen="true">
+
+</iframe>
+<div><button id="logout">Logout</button>
+<script src="js/index.js"></script>
+</div>
+
+</header>
+
 </body>
 </html>
-
